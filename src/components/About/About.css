@@ -1,0 +1,330 @@
+/* ===========================
+   About Section
+=========================== */
+
+.about{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    padding:120px 8%;
+    overflow:hidden;
+    margin-top: -70px;
+}
+
+.about-container{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:7rem;
+}
+
+/* ===========================
+   Left
+=========================== */
+
+/* ===========================
+   Left
+=========================== */
+
+.about-left{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.about-image-wrapper{
+
+    position:relative;
+
+    width:400px;
+    height:500px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+/* Glow */
+
+.glass-shadow{
+
+    position:absolute;
+
+    width:420px;
+    height:420px;
+
+    border-radius:50%;
+
+    background:
+    radial-gradient(
+        circle,
+        rgba(255, 255, 255, 0.205),
+        transparent 70%
+    );
+
+    filter:blur(80px);
+
+    z-index:0;
+}
+
+/* Back Glass */
+
+.glass-back{
+
+    position:absolute;
+
+    width:100%;
+    height:100%;
+
+    border-radius:32px;
+
+    background:rgba(255, 255, 255, 0.042);
+
+    border:1px solid rgba(255,255,255,.05);
+
+    transform:
+        rotate(-7deg)
+        translate(-18px,-12px);
+
+    backdrop-filter:blur(12px);
+
+    z-index:1;
+}
+
+/* Main Glass */
+
+.about-image-card{
+
+    position:relative;
+
+    width:100%;
+    height:100%;
+
+    overflow:hidden;
+
+    border-radius:45px;
+
+    background:rgba(255,255,255,.04);
+
+    backdrop-filter:blur(24px);
+
+    border:1px solid rgba(255,255,255,.14);
+
+    box-shadow:
+
+        0 0 0 1px rgba(255,255,255,.06),
+
+        0 25px 70px rgba(0,0,0,.45),
+
+        0 0 35px rgba(255,255,255,.08);
+
+    animation:floatGlass 6s ease-in-out infinite;
+
+    z-index:3;
+
+}
+.about-image-card img{
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    display:block;
+
+}
+/* ===========================
+   Right
+=========================== */
+
+.about-right{
+
+    flex:1;
+}
+
+.section-tag{
+
+    position:relative;
+
+    width:100%;
+
+
+    color:#cfcfcf;
+
+    letter-spacing:7px;
+
+    font-size:.9rem;
+
+    margin-bottom:40px;
+}
+
+.section-tag::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+    bottom:-15px;
+
+    width:100px;
+    height:1.5px;
+    border-radius: 20px;
+    background:
+
+    linear-gradient(
+
+        to right,
+
+        white,
+
+        transparent
+
+    );
+}
+
+.about-title{
+
+    font-size:clamp(2.5rem,4vw,4rem);
+
+    margin-bottom:2rem;
+
+    line-height:1.1;
+
+    font-weight:700;
+}
+
+.about-text{
+
+    color:#b6b6b6;
+
+    line-height:2;
+
+    font-size:1.05rem;
+
+    max-width:560px;
+
+    margin-bottom:2rem;
+}
+
+/* ===========================
+   Animations
+=========================== */
+
+@keyframes floatGlass{
+
+    0%,100%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-10px);
+
+    }
+
+}
+
+@keyframes dotPulse{
+
+    0%,100%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.6);
+
+    }
+
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:992px){
+
+    .about{
+
+        padding:90px 7%;
+    }
+
+    .about-container{
+
+        flex-direction:column;
+
+        gap:5rem;
+
+        text-align:center;
+    }
+
+    .section-tag{
+
+        margin-inline:auto;
+    }
+
+    .section-tag::after{
+
+        left:50%;
+
+        transform:translateX(-50%);
+    }
+
+    .about-text{
+
+        max-width:100%;
+    }
+
+    .about-image-wrapper{
+
+        width:330px;
+        height:420px;
+    }
+
+   
+
+}
+
+@media(max-width:768px){
+
+    .about{
+
+        padding:80px 20px;
+    }
+
+    .about-container{
+
+        gap:4rem;
+    }
+
+    .about-image-wrapper{
+
+        width:280px;
+        height:360px;
+    }
+
+    .about-title{
+
+        font-size:2.1rem;
+    }
+
+    .about-text{
+
+        font-size:.95rem;
+
+        line-height:1.9;
+    }
+
+    .section-tag::after{
+        width:80px;
+    }
+
+}

@@ -1,0 +1,27 @@
+/* .app {
+
+    min-height: 100vh;
+
+    background: #050505;
+
+} */
+
+
+main {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+}
+
+
+main h1 {
+
+    font-size: 3rem;
+
+}

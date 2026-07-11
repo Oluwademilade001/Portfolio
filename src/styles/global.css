@@ -1,0 +1,47 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+html,
+body,
+#root{
+    width: 100%;
+    min-height: 100%;
+    overflow-x: hidden;
+}
+
+body{
+
+    font-family:
+    "Space Grotesk",
+    sans-serif;
+
+    background:transparent;
+
+    color:var(--text-primary);
+
+    overflow-x:hidden;
+    margin: 0;
+}
+
+a{
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+button{
+
+    font-family:inherit;
+
+    cursor:pointer;
+
+}

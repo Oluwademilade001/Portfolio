@@ -1,0 +1,246 @@
+.background {
+    position: fixed;
+    inset: 0;
+
+    overflow: hidden;
+
+    z-index: -10;
+
+    background: linear-gradient(
+        135deg,
+        #0b0b0b 0%,
+        #111111 40%,
+        #171717 100%
+    );
+}
+
+/* --------------------------- */
+/* Base Gradient */
+/* --------------------------- */
+
+.bg-gradient{
+    position:absolute;
+    inset:0;
+
+    background:
+        radial-gradient(
+            circle at top,
+            rgba(255,255,255,.05),
+            transparent 45%
+        );
+}
+
+/* --------------------------- */
+/* Aurora */
+/* --------------------------- */
+
+.aurora{
+    position:absolute;
+
+    width:700px;
+    height:700px;
+
+    border-radius:50%;
+
+    filter:blur(140px);
+
+    opacity:.18;
+}
+
+.aurora-1{
+
+    top:-250px;
+    left:-250px;
+
+    background:white;
+
+    animation:auroraOne 18s ease-in-out infinite alternate;
+}
+
+.aurora-2{
+
+    bottom:-250px;
+    right:-250px;
+
+    background:#d9d9d9;
+
+    animation:auroraTwo 24s ease-in-out infinite alternate;
+}
+
+/* --------------------------- */
+/* Grid */
+/* --------------------------- */
+
+.grid{
+
+    position:absolute;
+    inset:0;
+
+    background-image:
+    linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px);
+
+    background-size:60px 60px;
+
+    animation:gridMove 40s linear infinite;
+}
+@keyframes gridMove{
+
+    from{
+
+        transform:translateY(0);
+
+    }
+
+    to{
+
+        transform:translateY(60px);
+
+    }
+
+}
+
+/* --------------------------- */
+/* Noise */
+/* --------------------------- */
+
+.noise{
+
+    position:absolute;
+    inset:0;
+
+    opacity:.025;
+
+    background-image:
+    radial-gradient(#ffffff 0.5px, transparent 0.5px);
+
+    background-size:8px 8px;
+}
+
+/* --------------------------- */
+/* Animations */
+/* --------------------------- */
+
+@keyframes auroraOne{
+
+    from{
+        transform:
+            translate(0,0)
+            scale(1);
+    }
+
+    to{
+        transform:
+            translate(180px,120px)
+            scale(1.25);
+    }
+
+}
+
+@keyframes auroraTwo{
+
+    from{
+        transform:
+            translate(0,0)
+            scale(1);
+    }
+
+    to{
+        transform:
+            translate(-200px,-100px)
+            scale(1.2);
+    }
+
+}
+
+/* Mouse Glow */
+
+.mouse-glow{
+
+    position:absolute;
+
+    width:300px;
+    height:300px;
+
+    border-radius:50%;
+
+    background:
+    radial-gradient(
+        circle,
+        rgba(255,255,255,.08),
+        transparent 70%
+    );
+
+    filter:blur(80px);
+
+    pointer-events:none;
+}
+
+.vignette{
+
+    position:absolute;
+    inset:0;
+
+    background:
+    radial-gradient(
+        circle,
+        transparent 45%,
+        rgba(0,0,0,.55) 100%
+    );
+
+    pointer-events:none;
+}
+
+/* ===========================
+   Mobile Background
+=========================== */
+
+@media (max-width: 768px) {
+
+    /* No mouse interaction on touch devices */
+    .mouse-glow {
+        display: none;
+    }
+
+    /* Softer aurora */
+    .aurora {
+        width: 300px;
+        height: 300px;
+        /* filter: blur(100px); */
+        /* opacity: .10; */
+    }
+
+    /* Bring the glows closer to the center */
+    .aurora-1 {
+        top: -100px;
+        left: -120px;
+        transform: translateX(-50%);
+    }
+
+    .aurora-2 {
+        bottom: -100px;
+        right: -120px;
+        right: auto;
+        transform: translateX(-50%);
+    }
+
+    /* Make the grid less distracting */
+    .grid {
+        background-size: 40px 40px;
+        /* opacity: .22; */
+    }
+
+    /* Noise should almost disappear */
+    .noise {
+        opacity: .01;
+    }
+
+    /* Softer vignette */
+    .vignette {
+        background: radial-gradient(
+            circle,
+            transparent 45%,
+            rgba(0,0,0,.25) 100%
+        );
+    }
+}

@@ -1,0 +1,265 @@
+/* ===========================
+   Contact
+=========================== */
+
+.contact{
+    min-height:100vh;
+
+    display:flex;
+    align-items:center;
+
+    padding:120px 8%;
+    margin-top: -70px;
+}
+
+.contact-container{
+
+    width:100%;
+
+    max-width:1200px;
+
+    margin:auto;
+
+    text-align:center;
+}
+
+/* ===========================
+   Heading
+=========================== */
+
+.contact-heading{
+
+    margin-bottom:70px;
+}
+
+.contact-title{
+
+    font-size:clamp(2rem,3.5vw,3.5rem);
+
+    line-height:1.1;
+
+    margin:25px 0;
+
+    font-weight:700;
+}
+
+.contact-text{
+
+    max-width:720px;
+
+    margin:0 auto;
+
+    color:#b8b8b8;
+
+    line-height:2;
+
+    font-size:1.05rem;
+}
+
+.contact .section-tag{
+    text-align:center;
+
+    margin:0 auto;
+
+}
+.contact .section-tag::after{
+    width: 100px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+}
+/* ===========================
+   Socials
+=========================== */
+
+.social-grid{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:25px;
+
+    flex-wrap:wrap;
+
+    margin-bottom:80px;
+}
+
+.social-card{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:18px;
+
+    width:200px;
+
+    height:50px;
+
+    text-decoration:none;
+
+    color:#fff;
+
+    border-radius:24px;
+
+    background:rgba(255,255,255,.04);
+
+    border:1px solid rgba(255,255,255,.10);
+
+    backdrop-filter:blur(20px);
+
+    transition:.35s ease;
+
+    box-shadow:
+        inset 0 1px 1px rgba(255,255,255,.08),
+        0 15px 35px rgba(0,0,0,.25);
+}
+
+.social-card:hover{
+
+    transform:translateY(-6px);
+
+    background:rgba(255,255,255,.07);
+
+    border-color:rgba(255,255,255,.22);
+
+    box-shadow:
+        inset 0 1px 1px rgba(255,255,255,.15),
+        0 20px 45px rgba(0,0,0,.35),
+        0 0 20px rgba(255,255,255,.06);
+}
+
+.social-card svg{
+
+    font-size:1.3rem;
+
+    flex-shrink:0;
+}
+
+.social-card span{
+
+    font-size:1rem;
+
+    font-weight:500;
+}
+
+/* ===========================
+   Divider
+=========================== */
+
+.contact-divider{
+
+    width:100%;
+
+    height:1px;
+
+    background:
+    linear-gradient(
+        to right,
+        transparent,
+        rgba(255,255,255,.18),
+        transparent
+    );
+
+    margin-bottom:45px;
+}
+
+/* ===========================
+   Footer
+=========================== */
+
+.contact-footer{
+
+    color:#9f9f9f;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:12px;
+
+    align-items:center;
+}
+
+.contact-footer p{
+
+    font-size:0.95rem;
+}
+
+.contact-footer span{
+
+    font-size:.85rem;
+
+    color:#777;
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:992px){
+
+    .contact{
+
+        padding:100px 7%;
+    }
+
+    .social-grid{
+
+        gap:20px;
+    }
+
+    .social-card{
+
+        width:220px;
+        height:85px;
+    }
+}
+
+@media(max-width:768px){
+
+    .contact{
+
+        padding:80px 20px;
+    }
+
+    .contact-title{
+
+        font-size:1.5rem;
+        margin-top: 40px;
+    }
+
+    .contact-text{
+
+        font-size:.95rem;
+
+        line-height:1.9;
+    }
+
+    .social-grid{
+
+        flex-direction:column;
+
+        align-items:center;
+        margin-top: -20px;
+
+    }
+
+    .social-card{
+
+        width:100%;
+
+        max-width:200px;
+
+        height:50px;
+    }
+    
+    .contact-footer {
+        margin-top: -20px;
+    }
+}

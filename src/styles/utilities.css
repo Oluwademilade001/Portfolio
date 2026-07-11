@@ -1,0 +1,25 @@
+.container{
+
+    width:min(90%, var(--container-width));
+
+    margin:auto;
+
+}
+
+.section{
+
+    padding:var(--section-padding) 0;
+
+}
+
+.text-muted{
+
+    color:var(--text-secondary);
+
+}
+
+.text-center{
+
+    text-align:center;
+
+}
